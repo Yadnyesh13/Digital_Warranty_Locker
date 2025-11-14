@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h2>Delete Warranty</h2>
+  <p>Are you sure you want to delete <strong>{{ warranty.item_name }}</strong>?</p>
+  <form method="post">
+    {% csrf_token %}
+    <button type="submit" style="background:#e75066;color:#fff;">Delete</button>
+    <a href="{% url 'dashboard' %}">Cancel</a>
+  </form>
+{% endblock %}

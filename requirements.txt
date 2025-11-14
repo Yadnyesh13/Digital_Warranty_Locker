@@ -1,0 +1,4 @@
+Django>=4.2
+boto3>=1.26
+django-storages[boto3]>=1.13
+python-dotenv>=1.0
